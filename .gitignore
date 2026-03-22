@@ -1,0 +1,77 @@
+# See https://github.com/github/gitignore/blob/main/Next.js.gitignore for reference
+
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+yarn.lock
+
+# Next.js
+/.next/
+/out/
+next-env.d.ts
+.next/
+.vercel
+
+# Production
+/build
+/dist
+out
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# TypeScript
+*.tsbuildinfo
+
+# Docker
+Dockerfile.*ignore
+
+# Testing
+/coverage
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Next.js standalone output (from next.config.js)
+standalone/
+
+# IDE
+. HISTORY
+.history
